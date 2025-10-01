@@ -1,0 +1,275 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "email": "admin@exemplo.com",
+      "senha": "admin123",
+      "perfil": "admin",
+      "nome": "ADM"
+    },
+    {
+      "id": "2",
+      "email": "usuario@exemplo.com",
+      "senha": "usuario123",
+      "perfil": "usuario",
+      "nome": "Iasmin"
+    },
+    {
+      "id": "40ec",
+      "nome": "Giovana",
+      "email": "gigi@gmail.com",
+      "senha": "1002302611",
+      "perfil": "usuario"
+    },
+    {
+      "id": "6072",
+      "nome": "Isabella",
+      "email": "isabella@gmail.com",
+      "senha": "542555in",
+      "perfil": "usuario"
+    },
+    {
+      "id": "7fbf",
+      "nome": "Iasmin",
+      "email": "iasmin@gmail.com",
+      "senha": "26ZK10q2",
+      "perfil": "usuario"
+    }
+  ],
+  "imovel": [
+    {
+      "id": "1",
+      "titulo": "Apartamento Moderno",
+      "imagemUrl": "assets/img/apartamento1.jpg",
+      "aluguel": 3500,
+      "condominio": 500,
+      "iptu": 200,
+      "seguroincendio": 100,
+      "taxaservico": 50,
+      "total": 3850,
+      "caracteristicas": {
+        "quartos": 2,
+        "banheiros": 2,
+        "tamanho": 50,
+        "vagas": 1,
+        "mobilia": "Sem",
+        "pet": "Aceita"
+      },
+      "endereco": "Rua Miguel Cervantes, Cachambi",
+      "cidade": "Rio de Janeiro",
+      "tipoImovel": "Apartamento",
+      "descricao": "Apartamento moderno e pronto para morar de 50m² no Cachambi, Rio de Janeiro. Este imóvel é a escolha perfeita para quem busca conforto e praticidade: possui 2 quartos e 2 banheiros, vem totalmente mobiliado e inclui 1 vaga de garagem. Com o diferencial de ser Pet Friendly, ele está situado na Rua Miguel Cervantes, próximo ao comércio local, e oferece um custo total mensal de R$ 3.850, garantindo total previsibilidade financeira.",
+      "corretorId": "1"
+    },
+    {
+      "id": "2",
+      "titulo": "Casa Aconchegante",
+      "imagemUrl": "assets/img/casa1.jpg",
+      "aluguel": 2800,
+      "condominio": 100,
+      "iptu": 150,
+      "seguroincendio": 80,
+      "taxaservico": 30,
+      "total": 3160,
+      "caracteristicas": {
+        "quartos": 3,
+        "banheiros": 1,
+        "tamanho": 80,
+        "vagas": 2,
+        "mobilia": "Sem",
+        "pet": "Aceita"
+      },
+      "endereco": "Avenida Brasil, Centro",
+      "cidade": "São Paulo",
+      "tipoImovel": "Casa",
+      "descricao": "Casa de vila aconchegante, ideal para família, com quintal.",
+      "corretorId": "1"
+    },
+    {
+      "id": "3",
+      "titulo": "Studio Compacto",
+      "imagemUrl": "assets/img/studio1.jpg",
+      "aluguel": 1800,
+      "condominio": 300,
+      "iptu": 50,
+      "seguroincendio": 40,
+      "taxaservico": 30,
+      "total": 2180,
+      "caracteristicas": {
+        "quartos": 1,
+        "banheiros": 1,
+        "tamanho": 35,
+        "vagas": 0,
+        "mobilia": "Com",
+        "pet": "Não aceita"
+      },
+      "endereco": "Rua da Consolação, Consolação",
+      "cidade": "São Paulo",
+      "tipoImovel": "Apartamento",
+      "descricao": "Studio moderno, perfeito para estudantes ou solteiros, próximo a transporte público.",
+      "corretorId": "1"
+    },
+    {
+      "id": "4",
+      "titulo": "Cobertura Luxuosa",
+      "imagemUrl": "assets/img/cobertura1.jpg",
+      "aluguel": 8300,
+      "condominio": "900",
+      "iptu": "300",
+      "seguroincendio": 250,
+      "taxaservico": 150,
+      "total": 9900,
+      "caracteristicas": {
+        "quartos": 4,
+        "banheiros": 4,
+        "tamanho": 150,
+        "vagas": 3,
+        "mobilia": "Com",
+        "pet": "Aceita"
+      },
+      "endereco": "Rua Oscar Freire, Jardim Paulista",
+      "cidade": "São Paulo",
+      "tipoImovel": "Cobertura",
+      "descricao": "Cobertura de alto padrão com vista panorâmica e piscina privativa.",
+      "corretorId": "1"
+    },
+    {
+      "id": "5",
+      "titulo": "Apartamento",
+      "imagemUrl": "assets/img/apartamento2.jpg",
+      "aluguel": 4200,
+      "condominio": 600,
+      "iptu": 250,
+      "seguroincendio": 120,
+      "taxaservico": 80,
+      "total": 5250,
+      "caracteristicas": {
+        "quartos": 3,
+        "banheiros": 2,
+        "tamanho": 75,
+        "vagas": 1,
+        "mobilia": "Sem",
+        "pet": "Aceita"
+      },
+      "endereco": "Rua Barão de Ipanema, Copacabana",
+      "cidade": "Rio de Janeiro",
+      "tipoImovel": "Apartamento",
+      "descricao": "Apartamento espaçoso com varanda, em prédio familiar e seguro.",
+      "corretorId": "1"
+    },
+    {
+      "id": "6",
+      "titulo": "Kitnet para Alugar",
+      "imagemUrl": "assets/img/kitnet1.jpg",
+      "aluguel": 1200,
+      "condominio": 150,
+      "iptu": 30,
+      "seguroincendio": 25,
+      "taxaservico": 15,
+      "total": 1420,
+      "caracteristicas": {
+        "quartos": 1,
+        "banheiros": 1,
+        "tamanho": 25,
+        "vagas": 0,
+        "mobilia": "Sem",
+        "pet": "Não aceita"
+      },
+      "endereco": "Rua do Catete, Catete",
+      "cidade": "Rio de Janeiro",
+      "tipoImovel": "Apartamento",
+      "descricao": "Kitnet simples e funcional, próximo ao metrô, ideal para quem busca praticidade.",
+      "corretorId": "1"
+    },
+    {
+      "id": "7",
+      "titulo": "Apartamento no Centro",
+      "imagemUrl": "assets/img/apartamento2.jpg",
+      "aluguel": 2800,
+      "condominio": 700,
+      "iptu": 150,
+      "seguroincendio": 80,
+      "taxaservico": 40,
+      "total": 3170,
+      "caracteristicas": {
+        "quartos": 3,
+        "banheiros": 2,
+        "tamanho": 80,
+        "vagas": 0,
+        "mobilia": "Sem",
+        "pet": "Aceita"
+      },
+      "endereco": "Avenida Brasil, Centro",
+      "cidade": "São Paulo",
+      "tipoImovel": "Apartamento",
+      "descricao": "Apartamento espaçoso, ideal para famílias, com fácil acesso ao transporte público.",
+      "corretorId": "1"
+    },
+    {
+      "id": "8",
+      "titulo": "Studio Confortável",
+      "imagemUrl": "assets/img/studio3.jpg",
+      "aluguel": 1800,
+      "condominio": 450,
+      "iptu": 50,
+      "seguroincendio": 50,
+      "taxaservico": 20,
+      "total": 2020,
+      "caracteristicas": {
+        "quartos": 1,
+        "banheiros": 1,
+        "tamanho": 35,
+        "vagas": 0,
+        "mobilia": "Com",
+        "pet": "Não Aceita"
+      },
+      "endereco": "Rua da Consolação, Consolação",
+      "cidade": "São Paulo",
+      "tipoImovel": "Studio",
+      "descricao": "Studio funcional e mobiliado, perfeito para estudantes ou profissionais solteiros.",
+      "corretorId": "1"
+    }
+  ],
+  "interesses": [
+    {
+      "id": "1",
+      "clienteId": 2,
+      "imovelId": 1
+    },
+    {
+      "id": "b777",
+      "clienteId": "40ec",
+      "imovelId": "4"
+    },
+    {
+      "id": "782e",
+      "clienteId": "40ec",
+      "imovelId": "1"
+    },
+    {
+      "id": "fd01",
+      "clienteId": "40ec",
+      "imovelId": "2"
+    },
+    {
+      "id": "eca1",
+      "clienteId": "6072",
+      "imovelId": "1"
+    },
+    {
+      "id": "6d6d",
+      "clienteId": "6072",
+      "imovelId": "6"
+    },
+    {
+      "id": "5dec",
+      "clienteId": "40ec",
+      "imovelId": "7"
+    },
+    {
+      "id": "0003",
+      "clienteId": "6072",
+      "imovelId": "7"
+    }
+  ]
+}

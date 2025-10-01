@@ -1,0 +1,82 @@
+<!-- Barra de navegação -->
+<div class="navbar">
+  <!-- Ícone do menu hambúrguer para abrir/fechar menu -->
+  <div class="menuImg" #menuIcon (click)="toggleMenu()">
+    <i class="fas fa-bars"></i>
+  </div>
+
+  <!-- Menu lateral, controlado pela variável "menuAtivo" -->
+  <div class="menu" #menu [class.active]="menuAtivo">
+    <!-- Links de navegação -->
+    <a href="/imovel">Imóveis</a>
+    <a href="/meus-interesses">Interesses</a>
+    <a href="/home">Logout</a>
+  </div>
+
+  <!-- Logo da imobiliária -->
+  <div class="logo">
+    <img src="assets/img/logo.png" alt="logo">
+  </div>
+
+  <!-- Exibe informações do usuário logado -->
+  <div class="user" *ngIf="authService.currentUser$ | async as user">
+    <i class="fas fa-user-circle"></i>
+    <span class="user-name">
+      <!-- Se for admin mostra ADM, senão mostra nome do usuário -->
+      {{ user.perfil === 'admin' ? 'ADM' : user.nome }}
+    </span>
+  </div>
+</div>
+
+<!-- Título principal da página -->
+<div class="container">
+  <h2>Meus Interesses</h2>
+</div>
+
+<!-- Lista de imóveis favoritos -->
+<div class="cards-container">
+  <!-- Percorre a lista de imóveis favoritos e gera um card para cada um -->
+  <div class="card-imovel" *ngFor="let imovel of imoveisFavoritos" [routerLink]="['/detalhes', imovel.id]">
+    
+    <!-- Imagem do imóvel -->
+    <div class="container-img">
+      <img *ngIf="imovel.imagemUrl" [src]="imovel.imagemUrl" alt="Imagem" class="img-card-imovel" />
+      <!-- Texto alternativo caso o imóvel não tenha imagem -->
+      <span *ngIf="!imovel.imagemUrl">Imagem</span>
+    </div>
+
+    <!-- Preço e botão de remover dos favoritos -->
+    <div class="preco-tipo">
+      R$ {{ imovel.aluguel | number }} Aluguel
+      <span class="favorito" (click)="removerFavorito(imovel.id)">
+        <i class="fas fa-heart text-red"></i>
+      </span>
+    </div>
+
+    <!-- Características do imóvel -->
+    <div class="detalhes">
+      {{ imovel.caracteristicas.tamanho }} m² - {{ imovel.caracteristicas.quartos }} quartos
+    </div>
+
+    <!-- Endereço e cidade -->
+    <div class="endereco">
+      {{ imovel.endereco }}<br>
+      {{ imovel.cidade }}
+    </div>
+  </div>
+
+  <!-- Caso não existam imóveis favoritos, mostra mensagem ao usuário -->
+  <div *ngIf="imoveisFavoritos.length === 0" class="mensagem-vazio">
+    <p>Você ainda não possui imóveis favoritos.</p>
+  </div>
+</div>
+
+<!-- Rodapé da página -->
+<div class="footer">
+  <div class="icons">
+    <i class="fa-brands fa-google"></i>
+    <!-- Link para o repositório do projeto -->
+    <a href="https://github.com/isabella444/imobiliaria"><i class="fa-brands fa-github"></i></a>
+    <i class="fa-brands fa-linkedin"></i>
+  </div>
+</div>

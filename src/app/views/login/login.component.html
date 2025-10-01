@@ -1,0 +1,43 @@
+<!-- Exibe a mensagem de erro, caso exista -->
+<div *ngIf="mensagemErro" class="mensagem-erro">
+  {{ mensagemErro }}
+</div>
+
+<!-- Ícone de seta que redireciona para a página inicial (home) -->
+<div class="voltar-home">
+  <a routerLink="/home" title="Ir para Home">
+    <i class="fas fa-arrow-left"></i>
+  </a>
+</div>
+
+<div class="container">
+  <!-- Título da página de login -->
+  <p>Login</p>
+
+  <!-- Campo de email com ícone -->
+  <div class="input-icon">
+    <!-- Two-way binding com a propriedade credenciais.email -->
+    <input type="email" placeholder="Email" [(ngModel)]="credenciais.email" name="email">
+    <i class="fa fa-user"></i>
+  </div>
+
+  <!-- Campo de senha com ícone -->
+  <div class="input-icon">
+    <!-- Two-way binding com a propriedade credenciais.senha -->
+    <input type="password" placeholder="Senha" [(ngModel)]="credenciais.senha" name="senha">
+    <i class="fa fa-lock"></i>
+  </div>
+
+  <!-- Botão que dispara o método fazerLogin() -->
+  <button (click)="fazerLogin()" type="submit">Login</button>
+
+  <!-- Link para página de cadastro -->
+  <h1>Ainda não possui conta <a href="/cadastro">Cadastre-se</a></h1>
+
+  <!-- Ícones de redes sociais (sem funcionalidade no momento) -->
+  <div class="icons">
+    <i class="fab fa-google"></i>
+    <i class="fab fa-github"></i>
+    <i class="fab fa-linkedin"></i>
+  </div>
+</div>
